@@ -1,0 +1,52 @@
+{
+  "activities": [
+    {
+      "id": 1,
+      "name": "Horseback Riding",
+      "image": "",
+      "description": "Horseback Riding Activity",
+      "duration": 4,
+      "cost": "60.00"
+    },
+    {
+      "id": 2,
+      "name": "Diving",
+      "image": "",
+      "description": "Diving Activity",
+      "duration": 5,
+      "cost": "95.00"
+    },
+    {
+      "id": 3,
+      "name": "Wine Tour & Tasting Session",
+      "image": "",
+      "description": "Wine Activity",
+      "duration": 2,
+      "cost": "35.00"
+    },
+    {
+      "id": 4,
+      "name": "Too long to Complete",
+      "image": "",
+      "description": "Too long Activity",
+      "duration": 12,
+      "cost": "5.00"
+    },
+    {
+      "id": 5,
+      "name": "Bird Watching",
+      "image": "",
+      "description": "Bird Watching Activity",
+      "duration": 6,
+      "cost": "45.00"
+    },
+    {
+      "id": 6,
+      "name": "Food Tour",
+      "image": "",
+      "description": "Food Tour Activity",
+      "duration": 7,
+      "cost": "115.00"
+    }
+  ]
+}
