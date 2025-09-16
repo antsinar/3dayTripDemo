@@ -17,5 +17,5 @@ export type Cost = {
 }
 
 export enum CurrencyOption {
-  '€',
+  EYRO = '€',
 }
