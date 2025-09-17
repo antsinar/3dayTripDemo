@@ -27,7 +27,6 @@ const availableStarts = computed(() => {
 const startSelected = ref<number>(state.days[0].start_dt)
 const startRepr = computed(() => {
   let val = startSelected.value ? new Date(startSelected.value).getHours() + ':00' : '-'
-  console.log(val)
   return val
 })
 watch(availableStarts, () => {

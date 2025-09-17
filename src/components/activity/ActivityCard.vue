@@ -7,9 +7,9 @@ import {
   CardDescription,
   CardContent,
   CardFooter,
-} from '../ui/card'
+} from '@/components/ui/card'
 import type { Activity } from '@/types/Activity'
-import Button from '../ui/button/Button.vue'
+import Button from '@/components/ui/button/Button.vue'
 import AssignToDay from '@/components/day/AssignToDay.vue'
 import { provide } from 'vue'
 

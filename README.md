@@ -1,33 +1,28 @@
 # 3daytrip
 
-This template should help get you started developing with Vue 3 in Vite.
+## Usage
 
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
+```bash
+############# Option 1: Build and run locally #############
+# Install project dependencies
+npm i
+# Build bundle w/o type checking
+npm run build-only
+# Preview locally
+npm run preview
+############# Option 2: Run as a container locally #############
+# build project container image (from project root)
+docker build .
+# run locally on http://localhost:8585 behind an nginx proxy
+docker run --rm --name 3dt -p 8585:80 3daytrip:latest -d
 ```
 
-### Compile and Hot-Reload for Development
+## Dependencies
 
-```sh
-npm run dev
-```
+- vue
+- vue-router for spa routing behaviour
+- pinia stores for state management
+- vueuse for useful composables
+- shadcn-vue components based on reka-ui & tailwindcss
 
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
+## Project Description

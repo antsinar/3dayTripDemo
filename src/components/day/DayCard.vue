@@ -34,16 +34,17 @@ function isActivityStart(da: DayActivities, slot: Slot) {
       >
         <div
           v-if="!slot.empty && isActivityStart(da, slot)"
-          class="flex gap-2 flex-wrap justify-center rounded-sm"
+          class="flex gap-2 flex-wrap justify-around items-center rounded-sm basis-0"
         >
           <p class="text-center text-wrap">
             {{ isActivityStart(da, slot)!.activity.name }}
           </p>
           <Button
-            class="px-2 rounded-full bg-black text-white"
+            class="font-bold"
             @click="state.removeDayActivity(day, isActivityStart(da, slot)!.activity.id)"
             >X</Button
           >
+          <!-- TODO: Add activity information on hover -->
         </div>
         <div class="flex justify-center gap-2">
           <p>{{ new Date(slot.start_dt).getHours() }}:00</p>

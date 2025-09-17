@@ -4,7 +4,6 @@ import ActivityCard from '@/components/activity/ActivityCard.vue'
 import ActivityContainer from '@/components/activity/ActivityContainer.vue'
 import ActivityFilter from '@/components/activity/ActivityFilter.vue'
 import { onMounted } from 'vue'
-import ActivityPagination from '@/components/activity/ActivityPagination.vue'
 import Button from '@/components/ui/button/Button.vue'
 import DayContainer from '@/components/day/DayContainer.vue'
 import DayCard from '@/components/day/DayCard.vue'
@@ -29,7 +28,7 @@ onMounted(() => {})
 
 <template>
   <div class="grid grid-cols-1 gap-8">
-    <div class="w-full flex justify-around">
+    <div class="px-4 w-full flex justify-around items-center">
       <h1 class="text-2xl">Welcome Traveller!</h1>
       <div class="flex gap-2">
         <Button @click="saveTrip">Save Trip</Button>
@@ -74,9 +73,9 @@ onMounted(() => {})
           <ActivityCard :activity="activity" />
         </div>
       </template>
-      <!-- <template v-slot:paginationSlot>
-        <ActivityPagination />
-      </template> -->
+      <template v-slot:paginationSlot>
+        <!-- TODO: Add pagination -->
+      </template>
     </ActivityContainer>
   </div>
 </template>
