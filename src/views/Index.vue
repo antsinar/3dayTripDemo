@@ -10,6 +10,7 @@ import DayCard from '@/components/day/DayCard.vue'
 import { parseSortEventValue, parseFilterEventValue } from '@/utils.ts'
 import { SortKeyOption } from '@/types/Sort'
 import { toast } from 'vue-sonner'
+import AssignToDay from '@/components/day/AssignToDay.vue'
 
 const state = useActivityStore()
 
@@ -70,7 +71,11 @@ onMounted(() => {})
       </template>
       <template v-slot:activitySlot>
         <div v-for="activity in state.sortedActivities" :key="activity.id">
-          <ActivityCard :activity="activity" />
+          <ActivityCard :activity="activity">
+            <AssignToDay>
+              <Button>Add to Trip</Button>
+            </AssignToDay>
+          </ActivityCard>
         </div>
       </template>
       <template v-slot:paginationSlot>

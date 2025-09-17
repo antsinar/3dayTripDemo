@@ -32,9 +32,7 @@ provide('activitySelected', props.activity.id)
     </CardContent>
     <CardFooter>
       <CardAction>
-        <AssignToDay>
-          <Button>Add to Trip</Button>
-        </AssignToDay>
+        <slot></slot>
       </CardAction>
     </CardFooter>
   </Card>
